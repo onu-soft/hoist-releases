@@ -1,19 +1,19 @@
 {
-  "version": "0.5.31",
-  "notes": "\n- 아이폰·아이패드: AVI(XviD·DivX)·WMV·FLV·MPG 영상을 재생합니다. 앱 안에서 바로 변환해 틉니다.\n- 아이폰·아이패드: 소리가 MP3 인 MKV 영상이 열리지 않던 것을 고쳤습니다.\n- 영상마다 재생 기록이 남습니다. 아이폰·아이패드의 영상 상세 화면에서 지난 결과를 보고, 이 기기에서 못 트는 파일은 재생 전에 알 수 있습니다.\n- 아이폰·아이패드: 재생할 수 없는 형식(XviD AVI 등)을 열면 닫기 단추가 사라져 나갈 수 없던 것을 고쳤습니다. 안내도 '이 기기에서는 재생할 수 없는 형식' 으로 바꿨습니다.\n- 아이폰·아이패드: 원격 영상 상세 화면의 장면 썸네일이 재생을 누른 뒤나 잠깐 실패한 뒤 빈칸으로 남던 것을 고쳤습니다.",
-  "pub_date": "2026-12-06T03:54:05Z",
+  "version": "0.5.32",
+  "notes": "\n- 맥: 오래 켜 두면 시스템 메모리를 몇 GB 씩 차지하던 것을 고쳤습니다.",
+  "pub_date": "2026-12-06T04:55:58Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHlHN3JXQTZDMFNpQXl5Wkt2bFdXcSt3Zmp0U0hFZ2pVRUh5SUxpZUZBbWZTaDhNV0k5U2thRmhidzBSVm52MnZOV2c4eS82Rkw4SlJpQ0FteHAxNkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMzcwCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMQoyYmF1eTdNS05pbm8xUUVaYXBHang2SFpJWWlHOHpKMXNvNVBhb0trcEJFYWJVazVPM3Q4L1ZNK2JaOU5EaU4xVHZxVjJjNk5KZldUcTNZT3ZKN1hEUT09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.31/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHdIcXhockVUNVFWU2ZuYXRJdzVWYXdkdElXd09MQ0FvRkk2di9mV3Q3R2VkRDNVWndzODlUWWMxOVhmbXo5QVlXL0V1TW1jUzVBV0c1ZzlTbzJzd0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMyMTIyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMgpzMXBxY2EwU3ozaVBHd2p1RGpML3NOOW1vZlZqdHNsQkhCUkE3T3ErT1gyb2lrd2RNSVhhbWtHU2dQclcyUlFCaXRmRWlsdUJRZmFWSEZQUEVJRTdDdz09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.32/Hoist.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHlHN3JXQTZDMFNpQXl5Wkt2bFdXcSt3Zmp0U0hFZ2pVRUh5SUxpZUZBbWZTaDhNV0k5U2thRmhidzBSVm52MnZOV2c4eS82Rkw4SlJpQ0FteHAxNkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMzcwCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMQoyYmF1eTdNS05pbm8xUUVaYXBHang2SFpJWWlHOHpKMXNvNVBhb0trcEJFYWJVazVPM3Q4L1ZNK2JaOU5EaU4xVHZxVjJjNk5KZldUcTNZT3ZKN1hEUT09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.31/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHdIcXhockVUNVFWU2ZuYXRJdzVWYXdkdElXd09MQ0FvRkk2di9mV3Q3R2VkRDNVWndzODlUWWMxOVhmbXo5QVlXL0V1TW1jUzVBV0c1ZzlTbzJzd0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMyMTIyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMgpzMXBxY2EwU3ozaVBHd2p1RGpML3NOOW1vZlZqdHNsQkhCUkE3T3ErT1gyb2lrd2RNSVhhbWtHU2dQclcyUlFCaXRmRWlsdUJRZmFWSEZQUEVJRTdDdz09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.32/Hoist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWC9iQzZsTVhJcW9rZ2p5SDRMbGdoVExaNDNnTnM3NGg0RDNqb0dkKzJKenhTSU96dnlBajNkWVpGOVdKVE9oSFNqdHNDWVltc1cyMXNWTGtiMVVvMGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI5MjQ0CWZpbGU6SG9pc3RfMC41LjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzEKckdCdVZlU2lTeE93dnlvVDVtdkQ3UDRkNWE0ZzFoVUc4ellBdUV5RUovcGsrS24rUzFXTytPbkp6b2dDOWZxN09TMElaU3ZxM0ZMTXBMTWJkWUNrQkE9PQo=",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.31/Hoist_0.5.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDRCa2xNQkJ4OVJ5dzZGN2E1RjJYa2dJUWI4N2d4M3JWT1p1M3pNRHdtdUJUaWlacDhWdFNRNndHbXNWV3pGaWVyQTNUNHRJWmhDaHNwNGhpYkNlaUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMyOTU3CWZpbGU6SG9pc3RfMC41LjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzIKRU9KR3VhdW85SDhiTzVKQVA2S1lFTktGcG5FTmgyMlhpSmRWcXBWdXJsYitRMGs5TzJGajZlZWFIcWJ1Q2sydUlXZngyWFpHazRLR0FYRmJEVndiREE9PQo=",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.32/Hoist_0.5.32_x64-setup.exe"
     }
   }
 }
