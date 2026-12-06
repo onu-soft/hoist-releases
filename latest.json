@@ -1,19 +1,19 @@
 {
-  "version": "0.5.32",
-  "notes": "\n- 맥: 오래 켜 두면 시스템 메모리를 몇 GB 씩 차지하던 것을 고쳤습니다.",
-  "pub_date": "2026-12-06T04:55:58Z",
+  "version": "0.5.33",
+  "notes": "\n- 맥: 0.5.32 에서 앱 화면이 비어 보이던 것을 고쳤습니다.",
+  "pub_date": "2026-12-06T09:26:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHdIcXhockVUNVFWU2ZuYXRJdzVWYXdkdElXd09MQ0FvRkk2di9mV3Q3R2VkRDNVWndzODlUWWMxOVhmbXo5QVlXL0V1TW1jUzVBV0c1ZzlTbzJzd0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMyMTIyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMgpzMXBxY2EwU3ozaVBHd2p1RGpML3NOOW1vZlZqdHNsQkhCUkE3T3ErT1gyb2lrd2RNSVhhbWtHU2dQclcyUlFCaXRmRWlsdUJRZmFWSEZQUEVJRTdDdz09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.32/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDh3d1JBc1lXb25Bc3FSb0VrZWNjSFNXbEpZMnpjYUlvU2U5eWZYY0hqc3d0R2xYL0pKd3JHZFFNZlhkWWZxbFE0U1JmVnZCMHlnZTZDay9UVC9WMmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3MTYyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMwozRlVweDdpeGRtdGxZbURjbnhHMlFhVFlPSU1rT25CV3BvYk55OXBCKytKUzZ4VlJrQXoxd01LLzg3L2Eyd1ZpSVQrUkt4amdwUVY5QTBGU2k2SWZEUT09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.33/Hoist.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHdIcXhockVUNVFWU2ZuYXRJdzVWYXdkdElXd09MQ0FvRkk2di9mV3Q3R2VkRDNVWndzODlUWWMxOVhmbXo5QVlXL0V1TW1jUzVBV0c1ZzlTbzJzd0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMyMTIyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMgpzMXBxY2EwU3ozaVBHd2p1RGpML3NOOW1vZlZqdHNsQkhCUkE3T3ErT1gyb2lrd2RNSVhhbWtHU2dQclcyUlFCaXRmRWlsdUJRZmFWSEZQUEVJRTdDdz09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.32/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDh3d1JBc1lXb25Bc3FSb0VrZWNjSFNXbEpZMnpjYUlvU2U5eWZYY0hqc3d0R2xYL0pKd3JHZFFNZlhkWWZxbFE0U1JmVnZCMHlnZTZDay9UVC9WMmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3MTYyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMwozRlVweDdpeGRtdGxZbURjbnhHMlFhVFlPSU1rT25CV3BvYk55OXBCKytKUzZ4VlJrQXoxd01LLzg3L2Eyd1ZpSVQrUkt4amdwUVY5QTBGU2k2SWZEUT09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.33/Hoist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDRCa2xNQkJ4OVJ5dzZGN2E1RjJYa2dJUWI4N2d4M3JWT1p1M3pNRHdtdUJUaWlacDhWdFNRNndHbXNWV3pGaWVyQTNUNHRJWmhDaHNwNGhpYkNlaUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMyOTU3CWZpbGU6SG9pc3RfMC41LjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzIKRU9KR3VhdW85SDhiTzVKQVA2S1lFTktGcG5FTmgyMlhpSmRWcXBWdXJsYitRMGs5TzJGajZlZWFIcWJ1Q2sydUlXZngyWFpHazRLR0FYRmJEVndiREE9PQo=",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.32/Hoist_0.5.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWCtQVGVVNWdHbkRGUlZZYmgyamRWVjFpelp3TEEyb0NYWWduVkYyNjFjUGl2U3J5UGtCL0g4QVl5V0FpTVNUQlpvdHlUYzczVUhwOTBMTWUyRktyVkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ5MjA4CWZpbGU6SG9pc3RfMC41LjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzMKU01OL2ZSaFRmWi9qVTdWS2JKWlFiOHNKd2pRY1YxamMzMEJRNDhqekhlemVrZzZFbHg2YUVWbVY2aHQ2ZFFxbmZmWXNIWHVlTXpFc01LM3FCU084QWc9PQo=",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.33/Hoist_0.5.33_x64-setup.exe"
     }
   }
 }
