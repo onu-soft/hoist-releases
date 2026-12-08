@@ -1,19 +1,19 @@
 {
-  "version": "0.5.33",
-  "notes": "\n- 맥: 0.5.32 에서 앱 화면이 비어 보이던 것을 고쳤습니다.",
-  "pub_date": "2026-12-06T09:26:49Z",
+  "version": "0.5.34",
+  "notes": "\n- 맥: 메뉴 막대의 '업데이트 확인…' 으로도 업데이트할 수 있습니다.\n- 캐스팅을 한 시간 넘게 보면 TV 가 자꾸 끊기던 것을, 이제 앱이 알아채 TV 재생을 몇 초 만에 새로 이어 줍니다.\n- 아이폰·아이패드: 덮개를 닫거나 화면을 잠그면 영상이 멈춘 뒤 몇 초 만에 다시 재생되던 것을 고쳤습니다.\n  다시 앱으로 돌아와도 멈춘 채로 둡니다.",
+  "pub_date": "2026-12-08T13:55:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDh3d1JBc1lXb25Bc3FSb0VrZWNjSFNXbEpZMnpjYUlvU2U5eWZYY0hqc3d0R2xYL0pKd3JHZFFNZlhkWWZxbFE0U1JmVnZCMHlnZTZDay9UVC9WMmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3MTYyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMwozRlVweDdpeGRtdGxZbURjbnhHMlFhVFlPSU1rT25CV3BvYk55OXBCKytKUzZ4VlJrQXoxd01LLzg3L2Eyd1ZpSVQrUkt4amdwUVY5QTBGU2k2SWZEUT09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.33/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDNWcjJFaUFlRnN6cHJpdW9WaHBFdTNWTjNwM1BPUW45VkUvZGpLV01LbytjMndObmpuejFVZno5cXA4aUlUeFFBc2g0M0lRMmJOOVFXN29oMzR4RHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2OTc1CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zNAoycVNJOU83SHZOQXBPZE1YUDlGQXJDNUdxYjl5NTR2MVI5TTJPMEJBRUVMTllqSlVLd0VlczFpakh4MUMzUDVBVGlLc3JrcGxmYS9oZkE2eXB4NUNDZz09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.34/Hoist.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDh3d1JBc1lXb25Bc3FSb0VrZWNjSFNXbEpZMnpjYUlvU2U5eWZYY0hqc3d0R2xYL0pKd3JHZFFNZlhkWWZxbFE0U1JmVnZCMHlnZTZDay9UVC9WMmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3MTYyCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMwozRlVweDdpeGRtdGxZbURjbnhHMlFhVFlPSU1rT25CV3BvYk55OXBCKytKUzZ4VlJrQXoxd01LLzg3L2Eyd1ZpSVQrUkt4amdwUVY5QTBGU2k2SWZEUT09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.33/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDNWcjJFaUFlRnN6cHJpdW9WaHBFdTNWTjNwM1BPUW45VkUvZGpLV01LbytjMndObmpuejFVZno5cXA4aUlUeFFBc2g0M0lRMmJOOVFXN29oMzR4RHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2OTc1CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zNAoycVNJOU83SHZOQXBPZE1YUDlGQXJDNUdxYjl5NTR2MVI5TTJPMEJBRUVMTllqSlVLd0VlczFpakh4MUMzUDVBVGlLc3JrcGxmYS9oZkE2eXB4NUNDZz09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.34/Hoist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWCtQVGVVNWdHbkRGUlZZYmgyamRWVjFpelp3TEEyb0NYWWduVkYyNjFjUGl2U3J5UGtCL0g4QVl5V0FpTVNUQlpvdHlUYzczVUhwOTBMTWUyRktyVkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ5MjA4CWZpbGU6SG9pc3RfMC41LjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzMKU01OL2ZSaFRmWi9qVTdWS2JKWlFiOHNKd2pRY1YxamMzMEJRNDhqekhlemVrZzZFbHg2YUVWbVY2aHQ2ZFFxbmZmWXNIWHVlTXpFc01LM3FCU084QWc9PQo=",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.33/Hoist_0.5.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDBVL2xtOTFRaWo0NE5lKytXZ0p4SCsyMVAwRnZGZ2JDQ3dpT0EzMEdJM3lSWDJHblUxcUpPTm1FenU0V1gxMUlJcDhzc3NXT1hUcmE0SzBDRnN3VHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4MTE1CWZpbGU6SG9pc3RfMC41LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzQKK2JTRXpreXV2Q3lzc21XeHJBemlIdU4vZnEvbUVCMmc5SEFuWnpENVMvdnNNZnkxK245WTBZRFR2Q2hrKzFGd0gydlczdlNTTlMvdllCbTFlMUtaQWc9PQo=",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.34/Hoist_0.5.34_x64-setup.exe"
     }
   }
 }
