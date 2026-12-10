@@ -1,19 +1,19 @@
 {
-  "version": "0.5.34",
-  "notes": "\n- 맥: 메뉴 막대의 '업데이트 확인…' 으로도 업데이트할 수 있습니다.\n- 캐스팅을 한 시간 넘게 보면 TV 가 자꾸 끊기던 것을, 이제 앱이 알아채 TV 재생을 몇 초 만에 새로 이어 줍니다.\n- 아이폰·아이패드: 덮개를 닫거나 화면을 잠그면 영상이 멈춘 뒤 몇 초 만에 다시 재생되던 것을 고쳤습니다.\n  다시 앱으로 돌아와도 멈춘 채로 둡니다.",
-  "pub_date": "2026-12-08T13:55:15Z",
+  "version": "0.5.35",
+  "notes": "\n- 아이폰·아이패드: 폴더를 오갈 때 파일 목록이 옆에서 밀려 들던 효과를 없앴습니다.\n- 아이폰·아이패드: 파일을 다운로드·업로드하는 동안에는 화면이 자동으로 꺼지지 않습니다.\n- 아이폰·아이패드: 전송 막대에 다운로드 속도와 남은 시간이 표시됩니다.\n- 아이폰·아이패드: 앱을 오래 뒤에 두었다 돌아와도 보던 탭과 영상 화면이 그대로 남습니다.\n- 맥: 큰 MKV 영상의 자막이 늦게 뜨던 것을 고쳤습니다. 한 번 연 영상은 바로 뜹니다.\n- 맥: 토렌트의 피어 포트가 가끔 바뀌던 것을 고쳤습니다.\n- 원격 파일을 지운 직후 그 파일을 계속 다시 읽으려던 것을 고쳤습니다.\n- 맥·아이폰·아이패드: NAS 영상을 어디까지 봤는지 iCloud 로 함께 기억합니다. 설정에서 끌 수 있습니다.\n- FTP: 옛 한국 서버의 한글 파일 이름이 깨지던 것을 고쳤습니다. 연결 설정에서 인코딩을 고를 수도 있습니다.\n- 아이패드: 모니터를 연결하면 영상은 모니터에 꽉 차게, 조작은 아이패드에서 합니다.",
+  "pub_date": "2026-12-10T13:32:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDNWcjJFaUFlRnN6cHJpdW9WaHBFdTNWTjNwM1BPUW45VkUvZGpLV01LbytjMndObmpuejFVZno5cXA4aUlUeFFBc2g0M0lRMmJOOVFXN29oMzR4RHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2OTc1CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zNAoycVNJOU83SHZOQXBPZE1YUDlGQXJDNUdxYjl5NTR2MVI5TTJPMEJBRUVMTllqSlVLd0VlczFpakh4MUMzUDVBVGlLc3JrcGxmYS9oZkE2eXB4NUNDZz09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.34/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDM3OE1nQzYrb1hJaHhqNnFMNlk3SVVCQWxwUFdxMW5YaTRYeXdqSkN6ZWRBYndFQk1BZDBPbkd1b1JteDFhelhWV0tvVXZaOGplN1pnbkVrZlZ3aWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4NjI3CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zNQpET3FFZlNqWnpZZzRBbFJJNExPTUJqRkZMejJkMnZqcEp4TElMSjVqS3RRUlY0QTkvS3drL0w1Wmo2SDBjMDc2NnYrTzgvbVkwT05PRGNtY1lobVhBZz09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.35/Hoist.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDNWcjJFaUFlRnN6cHJpdW9WaHBFdTNWTjNwM1BPUW45VkUvZGpLV01LbytjMndObmpuejFVZno5cXA4aUlUeFFBc2g0M0lRMmJOOVFXN29oMzR4RHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2OTc1CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zNAoycVNJOU83SHZOQXBPZE1YUDlGQXJDNUdxYjl5NTR2MVI5TTJPMEJBRUVMTllqSlVLd0VlczFpakh4MUMzUDVBVGlLc3JrcGxmYS9oZkE2eXB4NUNDZz09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.34/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDM3OE1nQzYrb1hJaHhqNnFMNlk3SVVCQWxwUFdxMW5YaTRYeXdqSkN6ZWRBYndFQk1BZDBPbkd1b1JteDFhelhWV0tvVXZaOGplN1pnbkVrZlZ3aWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4NjI3CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zNQpET3FFZlNqWnpZZzRBbFJJNExPTUJqRkZMejJkMnZqcEp4TElMSjVqS3RRUlY0QTkvS3drL0w1Wmo2SDBjMDc2NnYrTzgvbVkwT05PRGNtY1lobVhBZz09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.35/Hoist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDBVL2xtOTFRaWo0NE5lKytXZ0p4SCsyMVAwRnZGZ2JDQ3dpT0EzMEdJM3lSWDJHblUxcUpPTm1FenU0V1gxMUlJcDhzc3NXT1hUcmE0SzBDRnN3VHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4MTE1CWZpbGU6SG9pc3RfMC41LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzQKK2JTRXpreXV2Q3lzc21XeHJBemlIdU4vZnEvbUVCMmc5SEFuWnpENVMvdnNNZnkxK245WTBZRFR2Q2hrKzFGd0gydlczdlNTTlMvdllCbTFlMUtaQWc9PQo=",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.34/Hoist_0.5.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDd6cStveSt1ZDhoSFZTRE41TTR4eWtEY29zRUY2aG9FeEZnVDZLR1hzYlp0RlgzUFkvSXY2VHR6NWdEYWVVbDZhRktRSkFpd29IVW1DaUhEOXRzNmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5NTY5CWZpbGU6SG9pc3RfMC41LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzUKdngvcmEvS0Z2cTNocFRadGlyNHZFQlQ4dWlpUkFYVmd5T1dwTkx3UEtyMDJqREVFZWc1RHA5cVl3V1R2TzhkZGo2b0xROWRoZzZDZDRCMlJGUmJiRGc9PQo=",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.35/Hoist_0.5.35_x64-setup.exe"
     }
   }
 }
