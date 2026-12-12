@@ -1,19 +1,19 @@
 {
-  "version": "0.5.38",
-  "notes": "\n- 나스의 RAR·CBR 를 통째로 받지 않고 바로 엽니다. 안의 파일 하나만 받아 보여 줍니다.\n- 아이폰: 만화의 한 쪽짜리 넓은 그림이 반으로 잘리던 것을 고쳤습니다. 손가락을 오므리면 그 장 전체가 보입니다.\n- 계속 보기 '모두 지우기' 확인 창을 앱 모양으로 바꿨습니다.\n- 아이폰: 만화·PDF 아래 막대의 진행 손잡이가 아래로 처지던 것과 쪽 번호 칸이 어긋나 보이던 것을 고쳤습니다.\n- 아이폰: 만화 보기 메뉴를 아래로 밀거나 바깥을 눌러 닫을 수 있습니다.\n- 아이폰: 만화의 '높이·폭' 맞춤에서 그림 가장자리가 잘리던 것을 고쳤습니다.",
-  "pub_date": "2026-12-10T17:12:15Z",
+  "version": "0.5.39",
+  "notes": "\n- 아이폰: 전화·알람·긴급 알림이 끝나면 듣던 음악이 다시 재생됩니다.",
+  "pub_date": "2026-12-12T02:40:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWC9yN2lXV241d2k4M0VFVmQ4S3Z3Tk5LRG52NmdoSHcwOENxbGg3T2NMazZWRUUxRXlrdThFbXZqR1JwSHJUa25VZkVhMVlyWm5nODVORnV0WDY2SVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIxMzg0CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zOAo1SFo5TkhONlVBbzFaYlJIem81c0hUdHRUYWlPd0ppNlE5U1M3UTlXMm9qc05GcVQrVEpVdGJacmxDQkpvRy9DVUNrd0lXV3c2YjFNcVlHQTZLekhBdz09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.38/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDlEL2FHQTZOZDExSmFZcTJIYTFLL1FBUDlxOUNXYmJZMU9EaUU2N3pjSjFTcjV1M0hsUHgwSUN3S1FCK1o2R2lrQUJESXdqLzBnVEUvVE9tdVIwcndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQyMDE0CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zOQpmNU1XSGVUcmZwRWFoaW5hWkp0S2ZMRGU0OTN4cUx2L3ljaWFPNWluMlpycWJqZ1VscDJYMXh1RVRvd1FweTZ6MnNSQnhEcWR6TzVqY2ZwRXE0b1pBUT09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.39/Hoist.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWC9yN2lXV241d2k4M0VFVmQ4S3Z3Tk5LRG52NmdoSHcwOENxbGg3T2NMazZWRUUxRXlrdThFbXZqR1JwSHJUa25VZkVhMVlyWm5nODVORnV0WDY2SVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIxMzg0CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zOAo1SFo5TkhONlVBbzFaYlJIem81c0hUdHRUYWlPd0ppNlE5U1M3UTlXMm9qc05GcVQrVEpVdGJacmxDQkpvRy9DVUNrd0lXV3c2YjFNcVlHQTZLekhBdz09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.38/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDlEL2FHQTZOZDExSmFZcTJIYTFLL1FBUDlxOUNXYmJZMU9EaUU2N3pjSjFTcjV1M0hsUHgwSUN3S1FCK1o2R2lrQUJESXdqLzBnVEUvVE9tdVIwcndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQyMDE0CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zOQpmNU1XSGVUcmZwRWFoaW5hWkp0S2ZMRGU0OTN4cUx2L3ljaWFPNWluMlpycWJqZ1VscDJYMXh1RVRvd1FweTZ6MnNSQnhEcWR6TzVqY2ZwRXE0b1pBUT09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.39/Hoist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHdwQXR3eGx4cWlSNkwxajNKZEZOTFJINTFha083M0lXVkxmZnk1WjNBNEZ1K2hsTkxrNHdUcjNDakJhQWxkbE1GSC91bGpkWUowRFJUMGlDVGpQL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIyNzM0CWZpbGU6SG9pc3RfMC41LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzgKRjhzWCthMHVkME83QlE2YTJDT2xNcGNEdGp6MTR0bFNzM2dRbUVjV3VSYVhPWGF4NTFCenBleDNPeWk3VmpZdy9PSWUzL3gwd2c3WVBIb0t0RU1lQkE9PQo=",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.38/Hoist_0.5.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWC96RG1TZkp5emFHdSt6UjlmZkM2RlZkK3FqU3V0Q2N6dXdLUXRkOEsyRnRPemp5ejdnQkhpNmNSbHczMnNFdzhDYnZyL2NHWUlGWnhGU1BFK1F4RmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMjA4CWZpbGU6SG9pc3RfMC41LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMzkKRnZUWWkwZWRHaEdQNlUvTlFiMktTekptd1Y5dzZQVjBJck9UUGJWcTBOZlhaVDFIWGV3Z3dSaktQc1BhdmRhOUV5cjZXcFFnZEQzYnFkaWV2a1RiQUE9PQo=",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.39/Hoist_0.5.39_x64-setup.exe"
     }
   }
 }
