@@ -1,19 +1,19 @@
 {
-  "version": "0.5.40",
-  "notes": "\n- 파일 탭의 왼쪽·오른쪽 창마다 탭을 열 수 있습니다(맥 ⌘T·⌘W·⌘⇧[ ], 윈도우 Ctrl+T·Ctrl+W·Ctrl+Tab).\n  폴더를 가운데 클릭하면 새 탭에 열리고, 파일을 탭 위로 끌어 놓으면 그 폴더로 들어갑니다.\n- 파일·폴더 이름을 바꿔도 검색의 '자주 연 순' 기록이 사라지지 않습니다.\n- SFTP: 개인 키 파일로 로그인할 수 있습니다. 아무것도 넣지 않으면 SSH 에이전트와 기본 키(~/.ssh)를 씁니다.\n- 파일을 고르고 스페이스를 누르면 바로 미리 봅니다(사진·글자·영상 장면). ↑↓ 로 넘기고 Enter 로 엽니다.\n- 아이패드: 파일 탭의 창마다 탭을 열 수 있습니다(폴더를 길게 눌러 '새 탭에서 열기').",
-  "pub_date": "2026-12-12T13:21:29Z",
+  "version": "0.5.41",
+  "notes": "\n- SFTP: 처음 연결하는 서버는 신원(지문)을 확인하고, 서버 키가 바뀌면 연결 전에 알려 줍니다.\n- 파일 탭의 왼쪽·오른쪽 창마다 탭을 열 수 있습니다(맥 ⌘T·⌘W·⌘⇧[ ], 윈도우 Ctrl+T·Ctrl+W·Ctrl+Tab).\n  폴더를 가운데 클릭하면 새 탭에 열리고, 파일을 탭 위로 끌어 놓으면 그 폴더로 들어갑니다.\n- 파일·폴더 이름을 바꿔도 검색의 '자주 연 순' 기록이 사라지지 않습니다.\n- SFTP: 개인 키 파일로 로그인할 수 있습니다. 아무것도 넣지 않으면 SSH 에이전트와 기본 키(~/.ssh)를 씁니다.\n- 파일을 고르고 스페이스를 누르면 바로 미리 봅니다(사진·글자·영상 장면). ↑↓ 로 넘기고 Enter 로 엽니다.\n- 아이패드: 파일 탭의 창마다 탭을 열 수 있습니다(폴더를 길게 눌러 '새 탭에서 열기').",
+  "pub_date": "2026-12-12T13:44:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHl2eS9CdHJNTVFRa2tIaWFRcTh3aVNWbDVSdTBDa3p5c21TcUwwKzJEMHhNVkNzempjdFRqdXZ5WnIxYmVuTDRkdERSeTVPODNVaUViY2dqRS9xcndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgwNTc2CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS40MApUeU1sOEZKTGJtLytZdFdCTDk4YkJZSDhiYm5KR2hRRURUak10N3hjYXB1c3RrR0kwSlhaVC8vdEYzdEpTdmRwdklFb0tMemFQZzA1YkpIa09UQVdDUT09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.40/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDNrUDFBdWtZYnpNR2xRWDVnb3JlcFVKeU9yc0Y4RUhRRndBYjVTdGFuUFlpZGM5TU1FdE1WRFJiNTYvTEpGa1k0NGFzYTZaMEt4d3hOWWtnck56TkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgxOTczCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS40MQpubm90dHFlYTd4Y3cyM0VqampYWGp5UjVtSE9mS28rL1RyMldaZkVXK29zUWJvM1ZQZFpYYTVrcHc4TmRIbFFqM1lSNnhTQjNWZ1cvZ1JDQlpvOWlCUT09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.41/Hoist.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHl2eS9CdHJNTVFRa2tIaWFRcTh3aVNWbDVSdTBDa3p5c21TcUwwKzJEMHhNVkNzempjdFRqdXZ5WnIxYmVuTDRkdERSeTVPODNVaUViY2dqRS9xcndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgwNTc2CWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS40MApUeU1sOEZKTGJtLytZdFdCTDk4YkJZSDhiYm5KR2hRRURUak10N3hjYXB1c3RrR0kwSlhaVC8vdEYzdEpTdmRwdklFb0tMemFQZzA1YkpIa09UQVdDUT09Cg==",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.40/Hoist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDNrUDFBdWtZYnpNR2xRWDVnb3JlcFVKeU9yc0Y4RUhRRndBYjVTdGFuUFlpZGM5TU1FdE1WRFJiNTYvTEpGa1k0NGFzYTZaMEt4d3hOWWtnck56TkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgxOTczCWZpbGU6SG9pc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuNS40MQpubm90dHFlYTd4Y3cyM0VqampYWGp5UjVtSE9mS28rL1RyMldaZkVXK29zUWJvM1ZQZFpYYTVrcHc4TmRIbFFqM1lSNnhTQjNWZ1cvZ1JDQlpvOWlCUT09Cg==",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.41/Hoist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWDlML1NpdTlUUWg3NllBWWRuK2tWVGRKdDE1d1JoVmlmRG95RlJVMnBYd1NQMFdVNWVhWC9JZmpGQU0vYVhkcDBEWU1DM1RzWmd3TGoxa1hHSTdEeXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgxNjg4CWZpbGU6SG9pc3RfMC41LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNDAKbkU2RFlxTlBZSmhhV2tCRlpHM2p1RnFUSzUrZWZ1dkMxdytlT1dFNkVjM01Ub1RWSG1tcG5QemYwaVdYUmM2VkRHZzFHRFRSMm1LT2x2NXZNMlc5QWc9PQo=",
-      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.40/Hoist_0.5.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMXVTbHVCTWljWHp0bTVpWjdaZEtjOTVkR2pCR1lCRVBIakR1U1JPTDhRa1hVTmFMSHF1WHViUWR6RDh1K1ViNXM2OU1oVkJORjVYVlpFVGpRR3gzK1pOMHlEWEFVVHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgzMDUwCWZpbGU6SG9pc3RfMC41LjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNDEKU3lLSkcvcW81Z2UxMXl3YUlDK2FQNWo1dlFXK2Q5a1RSVklXdXpNL3dLUXVlbUpWUnNNcUxMb0ZjSlJpQ2IvQlQ0L0daYkVXa3A0RnhXdk8rRWxLQmc9PQo=",
+      "url": "https://github.com/onu-soft/hoist-releases/releases/download/v0.5.41/Hoist_0.5.41_x64-setup.exe"
     }
   }
 }
